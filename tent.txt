@@ -1,0 +1,58 @@
+ai-photoshoot-studio/
+│
+├── client/                 # Your React Frontend
+│   ├── node_modules/
+│   ├── public/
+│   │   ├── index.html
+│   │   └── favicon.ico
+│   ├── src/
+│   │   ├── assets/         # Fonts, icons, static images
+│   │   ├── components/     # Reusable UI pieces (buttons, spinners)
+│   │   │   ├── Header.jsx
+│   │   │   ├── ImageUploader.jsx (Handles direct-to-Cloudinary upload)
+│   │   │   └── GeneratedImageGallery.jsx
+│   │   ├── context/        # For React Context (e.g., Auth)
+│   │   │   └── AuthContext.jsx
+│   │   ├── hooks/          # Custom React hooks (e.g., useAuth)
+│   │   ├── pages/          # Your main app pages
+│   │   │   ├── Dashboard.jsx
+│   │   │   ├── Login.jsx
+│   │   │   └── Register.jsx
+│   │   ├── services/       # Functions that talk to APIs
+│   │   │   ├── api.js      (Holds Axios/Fetch for *your* backend)
+│   │   │   └── cloudinary.js (Handles the client-side upload logic)
+│   │   ├── App.jsx         # Main component, handles routing
+│   │   └── main.jsx        # Entry point
+│   ├── .env                # React's env vars (REACT_APP_...)
+│   ├── .gitignore
+│   └── package.json
+│
+├── server/                 # Your Node.js/Express Backend
+│   ├── node_modules/
+│   ├── config/             # Connection files & SDK initializers
+│   │   ├── db.js           (MongoDB connection)
+│   │   ├── cloudinary.js   (Cloudinary SDK config)
+│   │   └── gemini.js       (Google Generative AI SDK config)
+│   ├── controllers/        # Handles request/response logic
+│   │   ├── authController.js
+│   │   ├── userController.js
+│   │   └── generationController.js (The core logic!)
+│   ├── middleware/         # Functions to run before controllers
+│   │   ├── authMiddleware.js (Checks for valid JWT)
+│   │   └── errorHandler.js
+│   ├── models/             # Mongoose schemas
+│   │   ├── User.js
+│   │   └── Image.js        (Stores URLs, prompts, and user ID)
+│   ├── routes/             # Defines your API endpoints
+│   │   ├── authRoutes.js
+│   │   ├── userRoutes.js
+│   │   └── generationRoutes.js
+│   ├── services/           # Business logic for external APIs
+│   │   └── geminiService.js (Function to call Gemini API)
+│   ├── .env                # CRITICAL: API keys, secrets, DB string
+│   ├── .gitignore
+│   ├── package.json
+│   └── server.js           # Main Express server entry point
+│
+├── .gitignore              # Root .gitignore (to ignore /node_modules)
+└── README.md
