@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "flexura",
+  "private_key_id": "116a9a06f8ae743a324bc0000ec00add92fd0585",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQCokqN2EqEwXx4F\nsQpRxeuzzCLrt2rcvHormwWeWJU3Nv9NCXSEIxU4fPKF/6Ee6NG5eyqdBwhwwL9h\nkyHx3JXFfXpcOLoxrS+p4U6OAwRNQDTJGSi5BWAapKgO7/UnzL8mu/hhMoUNrsHi\n42sxyD9i6uiuj7oevDL+zzLofkVWGKR7F5Vv2fdeQLKrbv7Ejkn2igehJNn+X4Wj\nSdJkf/MWiArJ6bM3cVyp8l61xAhzcQwa1vY29C5g/K43ri5vmaqxYrieoe6/tRQm\n0f9HMYXvE9/iI7oFAsmoVAQ7/MLK+W+xV4Jn0leKgftZKCWdADfikYyiLSYIfpo/\nmzfnIZ8fAgMBAAECggEABQ8BdhWbs1vnXBGyrD7dkokEXevPJSNIIe7bqE4i4YP2\nUqrUovJ6keC4q79pZ7K3jcgIa1XpXEOB0BJzk6fO8XI72HCgsG+bXTm0UHFUEQ1l\niB4H1CWOe2jdh4qOjMyJdUbGxAPuwjkFpc1f9h/QPHkC1S+ITPZ7gUdZJmjuTmW6\nVXvfi3Ue+EdnCFEF1vZzW7mLMk5HH56PFHVaeJOPTlDjds/tZUT1QVraYY+ndQZs\nol6lePRDhFGzZ97EDmN/DHVtU53FHxF8RDFUgS/9/AiCvl6I1+cLkibPKkXKkZkW\nILxBfLlNeM4IwSzqUGi8OgPuabVQijEz7RYrh27KwQKBgQDtdm1V5cqimDbBtXqR\nzvqPIp5HJLjkULf1jIb4NO9D50YsIBZZFjOBWFMCGc2+ixCKxL5lk+YrKYRErM2V\nq/95ABYIjU9iWRGtWCFeA3wkEeVQZRxXGwHgJKt2kUZOHVys8/3bCGwA3nr2UDrQ\niRutUrLE2L7BRU6hGd56r17KSQKBgQC1u3uZtCXszYpKjc/e/Vl1d9EqB5kSlt9x\n2AzBHZkHzYShyHOFMLqqEvQX02jg/U5poP5gyVvhH4jDPeGlzeaL8wRBM3UqDqbJ\nK676JXHNSz2lVD/lSXnHKtVVd2NiiLBomUllo8QfNK7SdVub5B02X/KCq51PIblU\nfRyjJhpeJwKBgQDa0DPz4SmWJjjeysHFNjrARqAe4oHVMWQySmncsbqAkc6hvneZ\nY9HWMHNdDjX+jNqTZLQlmeGQiFMvjSRr9PAWqbOj8cLi1zxoxTsKDKAKBMuQB3vT\n8DkMN/4f5cIpHPlXDgYwHVSYgGpCKq/nlVABqKC+rxMnuRu5a8MMvijUsQKBgFtn\nGnlqFBEQJ9frj3t2LUJZqwfannCtFWEq6u9ONaOpCGZebUu2AIx9z+sT15IhlQin\ngomnfOCzfZPFUfKUproI1kD84pbum5BeujjyEFTS3QSEZUarN+amcnnz/DaYzTEu\nt625OnD/jFYp1JOJne+1PkHektYz/gSykG62QVjNAoGAEycGnkyiyJ78lIqlDg70\nBkt7X83vPzg5eiy0f3BvBUoHU73Qm0w9rDrwRhdoSiTFEGXcU/QgKofVZB2Wn+qD\nzGFnTB/abE2j8KFsoaAryWF04oUtyHqGc0AO8BbfMxx9dQC98/qO8Hzxs1rCRvUt\nCkbztYHVNNo99Drx55JlkSE=\n-----END PRIVATE KEY-----\n",
+  "client_email": "ecom-499@flexura.iam.gserviceaccount.com",
+  "client_id": "105214168454084842908",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/ecom-499%40flexura.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
