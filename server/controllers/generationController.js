@@ -281,6 +281,9 @@ const generate = async (req, res) => {
       },
       config: {
         responseModalities: [Modality.IMAGE],
+        imageConfig: {
+          aspectRatio: "1:1",
+        },
       },
     });
 
