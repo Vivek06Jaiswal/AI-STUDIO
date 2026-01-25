@@ -483,18 +483,7 @@
 }
 
 /* Header */
-/* .dashboard-header {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  flex-wrap: wrap;
-  margin-bottom: 30px;
-}
 
-.dashboard-header h2 {
-  font-size: 1.8rem;
-  font-weight: 700;
-} */
 .dashboard-header {
   display: flex;
   justify-content: space-between;
@@ -756,10 +745,10 @@ button:disabled {
 /* FULL PAGE CENTERING */
 .uploader-wrapper {
   display: flex;
-  justify-content: center; /* center horizontally */
-  align-items: center;     /* center vertically */
-  min-height: 100vh;       /* full viewport height */
-  background: #f8fafc;     /* optional: light background */
+  justify-content: center;
+  align-items: center; 
+  min-height: 100vh;      
+  background: #f8fafc;     
   padding: 20px;
 }
 

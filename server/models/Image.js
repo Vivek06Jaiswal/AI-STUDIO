@@ -6,7 +6,6 @@ const imageSchema = new mongoose.Schema(
     originalUrl: { type: String, required: true },
     generatedUrl: { type: String },
     prompt: { type: String },
-    // meta: { type: Object },
   },
   { timestamps: true }
 );

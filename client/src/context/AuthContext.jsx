@@ -1,23 +1,23 @@
-import React, { createContext, useState } from 'react';
+import React, { createContext, useState } from "react";
 export const AuthContext = createContext();
 
 export const AuthProvider = ({ children }) => {
   const [user, setUser] = useState(() => {
-    const raw = localStorage.getItem('user');
+    const raw = localStorage.getItem("user");
     return raw ? JSON.parse(raw) : null;
   });
 
   const setAuth = (token, userObj) => {
-    localStorage.setItem('token', token);
-    localStorage.setItem('user', JSON.stringify(userObj));
+    localStorage.setItem("token", token);
+    localStorage.setItem("user", JSON.stringify(userObj));
     setUser(userObj);
   };
 
   const logout = () => {
-    localStorage.removeItem('token');
-    localStorage.removeItem('user');
+    localStorage.removeItem("token");
+    localStorage.removeItem("user");
     setUser(null);
-    // optionally redirect to login: window.location.href = '/login';
+    // optionally redirect to HOME: window.location.href = '/';
   };
 
   return (

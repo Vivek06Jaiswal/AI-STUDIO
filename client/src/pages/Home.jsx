@@ -1,10 +1,12 @@
-import React from 'react';
-import { Link } from 'react-router-dom';
-
+import React from "react";
+import { Link } from "react-router-dom";
+import { FaCameraRetro, FaWandMagicSparkles } from "react-icons/fa6";
+import { FaShoppingBag } from "react-icons/fa";
+import { IoIosColorPalette } from "react-icons/io";
+import { AiTwotoneThunderbolt } from "react-icons/ai";
 export default function Home() {
   return (
     <div className="home">
-
       {/* HERO */}
       <section className="hero">
         <div className="hero-left">
@@ -13,8 +15,8 @@ export default function Home() {
             <span className="highlight">into Studio-Quality Images</span>
           </h1>
           <p className="hero-desc">
-            Upload your product image, write a creative prompt,
-            and our AI transforms it into high-converting eCommerce visuals.
+            Upload your product image, write a creative prompt, and our AI
+            transforms it into high-converting eCommerce visuals.
           </p>
           <Link to="/register" className="btn primary">
             Try AI Photoshoot
@@ -35,8 +37,8 @@ export default function Home() {
             <div className="prompt-card">
               <p className="prompt-title">Prompt</p>
               <p className="prompt-text">
-                “Luxury studio lighting, white background,
-                soft shadow, professional eCommerce style on a model wearing this dress”
+                “Luxury studio lighting, white background, soft shadow,
+                professional eCommerce style on a model wearing this dress”
               </p>
             </div>
 
@@ -69,7 +71,9 @@ export default function Home() {
           </div>
           <div className="step">
             <span>3</span>
-            <h3>AI Magic ✨</h3>
+            <h3>
+              AI Magic <FaWandMagicSparkles />
+            </h3>
             <p>Download studio-quality images</p>
           </div>
         </div>
@@ -79,10 +83,18 @@ export default function Home() {
       <section className="features">
         <h2>Built for Online Sellers</h2>
         <div className="feature-grid">
-          <div className="feature">📸 Studio-grade lighting</div>
-          <div className="feature">🎨 Creative AI backgrounds</div>
-          <div className="feature">🛍 Marketplace ready images</div>
-          <div className="feature">⚡ Fast & affordable</div>
+          <div className="feature">
+            <FaCameraRetro /> Studio-grade lighting
+          </div>
+          <div className="feature">
+            <IoIosColorPalette /> Creative AI backgrounds
+          </div>
+          <div className="feature">
+            <FaShoppingBag /> Marketplace ready images
+          </div>
+          <div className="feature">
+            <AiTwotoneThunderbolt /> Fast & affordable
+          </div>
         </div>
       </section>
 
@@ -94,7 +106,6 @@ export default function Home() {
           Start Creating Now
         </Link>
       </section>
-
     </div>
   );
 }

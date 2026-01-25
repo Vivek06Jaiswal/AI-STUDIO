@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState } from "react";
 
 export default function HistorySection({ history }) {
   const [selectedImage, setSelectedImage] = useState(null);
@@ -16,16 +16,18 @@ export default function HistorySection({ history }) {
                 <img
                   src={h.generatedUrl || h.originalUrl}
                   alt="thumb"
-                  onClick={() => setSelectedImage(h.generatedUrl || h.originalUrl)}
+                  onClick={() =>
+                    setSelectedImage(h.generatedUrl || h.originalUrl)
+                  }
                   className="clickable-img"
                 />
                 <div className="card-actions">
                   <button
                     className="btn primary small"
                     onClick={() => {
-                      const link = document.createElement('a');
+                      const link = document.createElement("a");
                       link.href = h.generatedUrl || h.originalUrl;
-                      link.download = 'image.jpg';
+                      link.download = "image.jpg";
                       link.click();
                     }}
                   >
@@ -51,7 +53,10 @@ export default function HistorySection({ history }) {
         <div className="image-modal" onClick={() => setSelectedImage(null)}>
           <div className="modal-content" onClick={(e) => e.stopPropagation()}>
             <img src={selectedImage} alt="Full View" />
-            <button className="btn close-btn" onClick={() => setSelectedImage(null)}>
+            <button
+              className="btn close-btn"
+              onClick={() => setSelectedImage(null)}
+            >
               ✕
             </button>
           </div>
