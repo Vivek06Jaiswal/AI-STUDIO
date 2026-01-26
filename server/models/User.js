@@ -1,28 +1,59 @@
+// mongoose import kar rahe hain schema aur model banane ke liye
 const mongoose = require("mongoose");
+
+// bcrypt import kar rahe hain password ko encrypt (hash) karne ke liye
 const bcrypt = require("bcryptjs");
 
+// User ka schema define kar rahe hain
 const userSchema = mongoose.Schema(
   {
-    name: { type: String, required: true },
-    email: { type: String, required: true, unique: true },
-    password: { type: String, required: true },
+    // User ka name store hoga
+    name: {
+      type: String,
+      required: true,
+    },
+
+    // User ka email (unique hona chahiye)
+    email: {
+      type: String,
+      required: true,
+      unique: true,
+    },
+
+    // User ka password (encrypted form me store hoga)
+    password: {
+      type: String,
+      required: true,
+    },
   },
-  { timestamps: true } // Automatically adds createdAt and updatedAt fields
+  {
+    // Ye automatically createdAt aur updatedAt add kar deta hai
+    timestamps: true,
+  }
 );
 
-// Middleware: Encrypt password BEFORE saving to DB
+//User save hone se pehle password encrypt karna
 userSchema.pre("save", async function (next) {
+  // Agar password modify nahi hua hai to dobara hash nahi karenge
   if (!this.isModified("password")) {
     next();
   }
+
+  // Password ke liye salt generate kar rahe hain
   const salt = await bcrypt.genSalt(10);
+
+  // Password ko hash (encrypt) kar rahe hain
   this.password = await bcrypt.hash(this.password, salt);
 });
 
-// Method: Check if entered password matches hashed password in DB
+//Login ke time password match karne ke liye
 userSchema.methods.matchPassword = async function (enteredPassword) {
+  // Entered password ko DB ke hashed password se compare karte hain
   return await bcrypt.compare(enteredPassword, this.password);
 };
 
+// User model create kar rahe hain
 const User = mongoose.model("User", userSchema);
+
+// Model export kar rahe hain taaki dusre files me use ho sake
 module.exports = User;

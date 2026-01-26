@@ -38,7 +38,8 @@ export default function Home() {
               <p className="prompt-title">Prompt</p>
               <p className="prompt-text">
                 “Luxury studio lighting, white background, soft shadow,
-                professional eCommerce style on a model wearing this dress”
+                professional eCommerce style on a female model wearing this
+                dress.”
               </p>
             </div>
 

@@ -1,14 +1,20 @@
+// React hooks import
 import React, { useState } from "react";
+
+// Axios API instance import
 import API from "../services/api";
+
+// Camera icon import
 import { FaCameraRetro } from "react-icons/fa6";
 
 export default function ImageUploader({ onDone }) {
+  // States define kar rahe hain
   const [file, setFile] = useState(null);
   const [prompt, setPrompt] = useState("");
   const [preview, setPreview] = useState(null);
   const [loading, setLoading] = useState(false);
 
-  // Preview image when uploaded
+  // Image select hone par preview show karne ke liye
   const handleFileChange = (e) => {
     const selectedFile = e.target.files[0];
     if (selectedFile) {
@@ -17,26 +23,39 @@ export default function ImageUploader({ onDone }) {
     }
   };
 
-  // Upload image to backend
+  // Image ko backend par upload karne ke liye
   const uploadToBackend = async (file) => {
     const form = new FormData();
     form.append("file", file);
+
     const res = await API.post("/upload", form, {
       headers: { "Content-Type": "multipart/form-data" },
     });
+
     return res.data.url;
   };
 
-  // Handle generation
+  // Generate button submit handler
   const handleSubmit = async (e) => {
     e.preventDefault();
-    if (!file || !prompt)
+
+    // Validation
+    if (!file || !prompt) {
       return alert("Please choose an image and write a prompt");
+    }
+
     setLoading(true);
     try {
+      // Pehle image upload
       const imageUrl = await uploadToBackend(file);
+
+      // Phir AI generate API call
       const res = await API.post("/generate", { imageUrl, prompt });
+
+      // Parent component ko result bhej rahe hain
       onDone(res.data.image);
+
+      // Form reset
       setFile(null);
       setPreview(null);
       setPrompt("");
@@ -77,7 +96,7 @@ export default function ImageUploader({ onDone }) {
         </label>
       )}
 
-      {/* PROMPT */}
+      {/* PROMPT INPUT */}
       <textarea
         value={prompt}
         onChange={(e) => setPrompt(e.target.value)}
@@ -86,7 +105,7 @@ export default function ImageUploader({ onDone }) {
         className="prompt-textarea"
       />
 
-      {/* SUBMIT */}
+      {/* SUBMIT BUTTON */}
       <button
         type="submit"
         className="btn primary-btn"
