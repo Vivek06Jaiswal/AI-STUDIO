@@ -52,10 +52,7 @@ export default function Dashboard() {
       </header>
 
       {/* Uploader + Prompt */}
-      <h3>AI Photoshoot Studio</h3>
-      <div className="uploader-wrapper">
-        <ImageUploader onDone={onDone} />
-      </div>
+      <ImageUploader onDone={onDone} />
 
       {/* Latest Generated Image */}
       {lastImage && (

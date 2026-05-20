@@ -11,9 +11,11 @@
   "license": "ISC",
   "description": "Backend for AI Photoshoot Studio",
   "dependencies": {
+    "@fal-ai/client": "^1.10.1",
     "@google-cloud/vertexai": "^1.10.0",
     "@google/genai": "^1.29.0",
     "@google/generative-ai": "^0.24.1",
+    "@huggingface/inference": "^4.13.15",
     "axios": "^1.13.2",
     "bcryptjs": "^3.0.3",
     "cloudinary": "^2.8.0",
@@ -24,6 +26,7 @@
     "jsonwebtoken": "^9.0.2",
     "mongoose": "^8.19.3",
     "multer": "^2.0.2",
+    "node-fetch": "^3.3.2",
     "sharp": "^0.34.5",
     "streamifier": "^0.1.1"
   },

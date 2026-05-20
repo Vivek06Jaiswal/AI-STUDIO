@@ -306,7 +306,7 @@
   display: flex;
   justify-content: center;
   align-items: center;
-  background: linear-gradient(135deg, #667eea, #764ba2);
+  background: #f0f4ff;
   font-family: 'Segoe UI', sans-serif;
 }
 
@@ -393,7 +393,7 @@
   display: flex;
   justify-content: center;
   align-items: center;
-  background: linear-gradient(135deg, #667eea, #764ba2);
+  background: #f0f4ff;
   font-family: 'Segoe UI', sans-serif;
 }
 
